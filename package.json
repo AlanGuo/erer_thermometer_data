@@ -1,0 +1,47 @@
+{
+  "name": "erer_thermometer_data",
+  "version": "1.0.0",
+  "description": "erer_thermometer_data",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev:preload": "ts-node src/preload.ts",
+    "dev:cache": "ts-node src/cache-manager.ts",
+    "build": "node scripts/build.js",
+    "watch": "tsc -w",
+    "clean": "rm -rf dist",
+    "preload": "node dist/src/preload",
+    "cache": "node dist/src/cache-manager",
+    "cache-manager": "ts-node src/cache-manager.ts",
+    "test": "uvu tests",
+    "test:watch": "uvu tests --watch"
+  },
+  "keywords": [
+    "thermometer",
+    "indicator",
+    "tradingview"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/redis": "^4.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0",
+    "uvu": "^0.5.6"
+  },
+  "dependencies": {
+    "@alandlguo/tradingview-api": "^1.2.3",
+    "csv-writer": "^1.6.0",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.0",
+    "fast-csv": "^5.0.2",
+    "https-proxy-agent": "^7.0.6",
+    "mathjs": "^14.5.3",
+    "redis": "^4.6.0",
+    "winston": "^3.17.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "packageManager": "yarn@1.22.0"
+}

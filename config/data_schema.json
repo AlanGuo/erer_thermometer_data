@@ -1,0 +1,25 @@
+{
+  "comparison_data_schema": {
+    "timestamp": "number",
+    "symbol": "string", 
+    "ohlcv": {
+      "open": "number",
+      "high": "number", 
+      "low": "number",
+      "close": "number",
+      "volume": "number"
+    },
+    "indicators": {
+      "user_thermometer": "number",
+      "erer_thermometer": "number",
+      "components": {
+        "rsi": "number",
+        "macd_norm": "number",
+        "tsi_norm": "number", 
+        "bb_position": "number",
+        "stoch": "number",
+        "ma_distance": "number"
+      }
+    }
+  }
+}

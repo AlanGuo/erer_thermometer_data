@@ -1,0 +1,11 @@
+services:
+# Redis
+  redis:
+    image: redis:latest
+    container_name: tc-redis
+    command: redis-server --dir /data
+    restart: always
+    volumes:
+    - ./docker-data/redis:/data
+    ports:
+    - 6379:6379
